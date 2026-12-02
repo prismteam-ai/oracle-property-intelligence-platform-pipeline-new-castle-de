@@ -1,0 +1,15 @@
+{
+  "county": "new-castle-de",
+  "inventoried_at": "2026-11-06T20:30:58.423Z",
+  "submissions": [
+    {
+      "repo": "oracle-property-intelligence-platform-pipeline-new-castle-de",
+      "pr": 1,
+      "author": "adamkalamchi",
+      "state": "OPEN",
+      "head": "prismteam-ai/oracle-property-intelligence-platform-pipeline-new-castle-de:newcastle-county-pipeline",
+      "kind": "pr",
+      "url": "https://github.com/prismteam-ai/oracle-property-intelligence-platform-pipeline-new-castle-de/pull/1"
+    }
+  ]
+}

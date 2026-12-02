@@ -1,0 +1,11 @@
+Invalid string length
+file:///Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/fetch.mjs:103
+  writeFileSync(`${dir}/rows.ndjson.gz`, gzipSync(lines.join('\n') + '\n'));
+                                                        ^
+
+RangeError: Invalid string length
+    at Array.join (<anonymous>)
+    at fetchLayer (file:///Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/fetch.mjs:103:57)
+    at async file:///Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/fetch.mjs:114:11
+
+Node.js v26.13.1

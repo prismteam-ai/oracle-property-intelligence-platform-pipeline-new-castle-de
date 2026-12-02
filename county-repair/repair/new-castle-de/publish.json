@@ -1,0 +1,29 @@
+{
+  "dry_run": false,
+  "plan": {
+    "county": "new-castle-de",
+    "page": "counties/DE/new-castle.json",
+    "branch": "repair/de-new-castle",
+    "pr_route": "token",
+    "car_file": "/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/convert-full/county.car",
+    "car_bytes": 4326684544,
+    "expected_root": "baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq",
+    "expected_tables": "baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa",
+    "schema": "bafkreidtbnd4ldygaykwsaoles4u2nxqv6l7rhis7mox5uywvrrpzsjety"
+  },
+  "page_json": {
+    "county": "new-castle",
+    "state": "DE",
+    "fips": "10003",
+    "groups": {
+      "county": {
+        "cid": "baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq",
+        "schema": "bafkreidtbnd4ldygaykwsaoles4u2nxqv6l7rhis7mox5uywvrrpzsjety",
+        "tables": "baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa",
+        "car": "bafybeici5ow3ba3bqftmajskgkndykmk2ybfo5lsfib25ibn6rwd5sebfi"
+      }
+    }
+  },
+  "pr": "https://github.com/elephant-xyz/atlas/pull/268",
+  "published_at": "2026-12-02T16:43:32.458Z"
+}

@@ -1,0 +1,137 @@
+{
+  "county": "new-castle-de-permits",
+  "submission": "new: New Castle County GIS permit layers (CustomMaps/Permits/MapServer 0-5, 11), joined by PRCLID to the County group parcel; no prior submission",
+  "mode": "full",
+  "started_at": "2026-12-02T16:57:11.985Z",
+  "stages": {
+    "source": {
+      "file": "/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/source/../new-castle-de/source",
+      "url": "local: node repair/new-castle-de/fetch.mjs (https://gis.nccde.org/agsserver/rest/services/CustomMaps/Permits/MapServer)"
+    },
+    "transform": {
+      "source": "/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/source",
+      "layer3_rows": 584932,
+      "layer3_repeated_rows": 172049,
+      "subset_rows": 77259,
+      "subset_added": 11345,
+      "subset_already_in_layer3": 65914,
+      "candidates": 424228,
+      "permits_joined": 421178,
+      "permits_unjoined": 3050,
+      "unjoined_by_reason": {
+        "no_parcel": 2335,
+        "no_permit_number": 0,
+        "parcel_not_in_county_parcels_layer": 715
+      },
+      "join_rate_pct": 99.281,
+      "parcels_with_permits": 118775,
+      "properties": 118570,
+      "permits": 421178,
+      "max_permits_on_a_parcel": 1311,
+      "files": 1553776,
+      "addressless_parcels": 13,
+      "unmapped": {
+        "APDESC": {},
+        "APTYPE": {
+          "PREUTIL": 3,
+          "EXISTBLDG": 8
+        },
+        "WORKTYPE": {
+          "BUILDING RENOVATION & ADDITION": 643,
+          "ASSEMBLY USE BUILDING": 11,
+          "TEMPORARY PERMIT": 32,
+          "OTHER BOA APPLICATIONS": 3,
+          "COMMERCIAL USE VERIFICATION": 40,
+          "RECREATIONAL USE VERFICATION": 17,
+          "ATF USE VERIFICATION": 1,
+          "GENERAL PERMIT": 126,
+          "RESIDENTIAL USE VERFICATION": 2,
+          "INDUSTRIAL USE VERFICAT": 6,
+          "MISCELLANEOUS USE VERFICATION": 1,
+          "EXISTING USE VERIFICATION": 2,
+          "EDUCATIONAL USE VERIFICATION": 4,
+          "UTILITY USE VERFICATION": 2,
+          "SPECIAL EXCEPTION": 1,
+          "OFFICE USE VERFICATION": 4,
+          "AGRICULTURAL USE VERIFICATION": 10,
+          "ABC VERIFICAITON": 1
+        },
+        "STAT": {}
+      },
+      "coverage": {
+        "jurisdictions_included": [
+          "New Castle County permit system (unincorporated county and the towns it permits), 1998-06 to date"
+        ],
+        "not_covered": [
+          "Wilmington",
+          "Newark",
+          "other municipalities that issue their own permits"
+        ]
+      },
+      "all_candidates": {
+        "type": {
+          "MechanicalHVAC": 148354,
+          "Plumbing": 98040,
+          "GeneralBuilding": 42800,
+          "BuildingAddition": 58378,
+          "null": 8769,
+          "ResidentialConstruction": 29342,
+          "CommercialConstruction": 17616,
+          "PoolSpaInstallation": 8194,
+          "Demolition": 8015,
+          "MobileHomeRV": 633,
+          "AdministrativeApproval": 1750,
+          "UtilitiesConnection": 1,
+          "SiteDevelopment": 1
+        },
+        "action": {
+          "Replacement": 110906,
+          "null": 187639,
+          "New": 56680,
+          "Addition": 51031,
+          "Alteration": 15637
+        },
+        "status": {
+          "Permitted": 15889,
+          "Completed": 405713,
+          "null": 218,
+          "OnHold": 73
+        },
+        "no_issue_date": 0,
+        "no_completion_date": 16212,
+        "no_permit_number": 0,
+        "issue_year_min": "1998",
+        "issue_year_max": "2026"
+      },
+      "seed_group": "bafkreigquj5dtculoggaejynrbqfoz7hwt4gzf3fkpxzdpipeutgqtxcju",
+      "property_improvement_group": "bafkreicyzlp65yrmpe674iijzzpsyzfbo3rluo5ejxhv7yl36x4socq3uy"
+    },
+    "car": {
+      "ok": true,
+      "root": "baguqeerah276bes4g47yxjnikrypoxrov6uvj6l4jlbjfxwn4fi3wsxhy5ta",
+      "file": "/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/convert-full/county.car",
+      "blocks": 598005,
+      "layout": "packed",
+      "data_groups": 237140,
+      "packed": 118568,
+      "not_packed": 2,
+      "summary": "CAR passed every check"
+    },
+    "tables": {
+      "root": "baguqeera6ggjcnlyxjwf4u72afuhheanp5wqfpp5kh6fumhd2vku6w2ydjga",
+      "tables": [
+        "address",
+        "address_has_parcel",
+        "parcel",
+        "properties",
+        "property",
+        "property_has_property_improvement",
+        "property_improvement"
+      ],
+      "missing": []
+    }
+  },
+  "ok": true,
+  "note": "Built by repair/new-castle-de/convert-chain.sh with Elephant CLI 2 (build 94db3af): transform, flatten, packed hash, CAR validate, export-tables.",
+  "finished_at": "2026-12-02T17:03:02.048Z"
+}

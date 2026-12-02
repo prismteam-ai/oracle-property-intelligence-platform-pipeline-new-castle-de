@@ -1,0 +1,32 @@
+{
+  "new-castle-de": {
+    "submission": "re-mined: county GIS Parcels/0 plus Structures/6 buildings (#1 adamkalamchi lacks per-row provenance)",
+    "transform": "transforms/new-castle-de/transform.mjs",
+    "source": {
+      "file": "rows.ndjson.gz",
+      "url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0 (+ MapServer/6 Structures, source/structures/rows.ndjson.gz)",
+      "fetch": "node repair/new-castle-de/fetch.mjs"
+    },
+    "sampler": "transform",
+    "data_groups": [
+      "Seed",
+      "County"
+    ],
+    "decisions": "2026-11-10: parcel-only exception approved (GIS 203,900 vs ~214,788 assessed, likely unit parcels without polygons; permits out of scope); publication approved (public anonymous county GIS layer, no published licence)"
+  },
+  "new-castle-de-permits": {
+    "submission": "new: New Castle County GIS permit layers (CustomMaps/Permits/MapServer 0-5, 11), joined by PRCLID to the County group parcel; no prior submission",
+    "transform": "transforms/new-castle-de-permits/transform.mjs",
+    "source": {
+      "file": "../new-castle-de/source",
+      "url": "local: node repair/new-castle-de/fetch.mjs (https://gis.nccde.org/agsserver/rest/services/CustomMaps/Permits/MapServer)",
+      "fetch": "node repair/new-castle-de/fetch.mjs"
+    },
+    "sampler": "transform",
+    "data_groups": [
+      "Seed",
+      "Property_Improvement"
+    ],
+    "coverage": "New Castle County permit system (unincorporated county and towns it permits); not covered: Wilmington, Newark and other self-permitting municipalities"
+  }
+}

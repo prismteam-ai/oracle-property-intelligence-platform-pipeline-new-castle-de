@@ -1,0 +1,10 @@
+{
+  "api": "https://rpc.filebase.io",
+  "root": "baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa",
+  "countyRoot": "baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq",
+  "parts": 30,
+  "gatewayUrl": "https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa",
+  "uploadedAt": "2026-12-02T16:43:26.072Z",
+  "via": "import-tables.mjs (atlas transferTablesViaS3: S3 import=car, DE/new-castle county)",
+  "pinned": true
+}

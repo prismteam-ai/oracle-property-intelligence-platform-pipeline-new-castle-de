@@ -1,0 +1,10 @@
+{
+  "api": "https://rpc.filebase.io",
+  "root": "baguqeera6ggjcnlyxjwf4u72afuhheanp5wqfpp5kh6fumhd2vku6w2ydjga",
+  "countyRoot": "baguqeerah276bes4g47yxjnikrypoxrov6uvj6l4jlbjfxwn4fi3wsxhy5ta",
+  "parts": 7,
+  "gatewayUrl": "https://ipfs.filebase.io/ipfs/baguqeera6ggjcnlyxjwf4u72afuhheanp5wqfpp5kh6fumhd2vku6w2ydjga",
+  "uploadedAt": "2026-12-02T17:07:39.838Z",
+  "via": "import-tables.mjs (atlas transferTablesViaS3: S3 import=car, DE/new-castle property_improvement)",
+  "pinned": true
+}

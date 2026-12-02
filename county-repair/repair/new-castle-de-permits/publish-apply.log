@@ -1,0 +1,48 @@
+17:03:04 [publish new-castle-de-permits] s3-car: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/publish-s3-car.log
+17:03:55 [publish new-castle-de-permits] s3-car: done
+17:04:49 [publish new-castle-de-permits] s3-import: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/publish-s3-import.log
+17:04:50 [publish new-castle-de-permits] s3-import: done
+17:04:51 [publish new-castle-de-permits] s3-import: server-side copy failed (the copy was not imported as a car (Cid QmYMKRfnUHnoUMAxb5Ff6x3cQPqSTrSpuHMHPpCcGJ5NuM, want baguqeerah276bes4g47yxjnikrypoxrov6uvj6l4jlbjfxwn4fi3wsxhy5ta)); uploading the local car with import=car
+17:04:51 [publish new-castle-de-permits] s3-import-upload: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/publish-s3-import-upload.log
+17:05:24 [publish new-castle-de-permits] s3-import-upload: done
+17:05:24 [publish new-castle-de-permits] s3-import: pin/ls lists baguqeerah276bes4g47yxjnikrypoxrov6uvj6l4jlbjfxwn4fi3wsxhy5ta
+17:05:24 [publish new-castle-de-permits] upload-tables: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/publish-upload-tables.log
+17:05:34 [publish new-castle-de-permits] upload-tables: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/publish-upload-tables.log
+17:05:43 [publish new-castle-de-permits] import-tables: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/publish-import-tables.log
+17:07:39 [publish new-castle-de-permits] import-tables: done
+17:07:40 [publish new-castle-de-permits] pin/ls lists the archive and tables roots
+{
+  "dry_run": false,
+  "plan": {
+    "county": "new-castle-de-permits",
+    "page": "counties/DE/new-castle.json",
+    "branch": "repair/de-new-castle",
+    "pr_route": "token",
+    "car_file": "/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/convert-full/county.car",
+    "car_bytes": 672783196,
+    "expected_root": "baguqeerah276bes4g47yxjnikrypoxrov6uvj6l4jlbjfxwn4fi3wsxhy5ta",
+    "expected_tables": "baguqeera6ggjcnlyxjwf4u72afuhheanp5wqfpp5kh6fumhd2vku6w2ydjga",
+    "schema": "bafkreicyzlp65yrmpe674iijzzpsyzfbo3rluo5ejxhv7yl36x4socq3uy"
+  },
+  "page_json": {
+    "county": "new-castle",
+    "state": "DE",
+    "fips": "10003",
+    "groups": {
+      "county": {
+        "cid": "baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq",
+        "schema": "bafkreidtbnd4ldygaykwsaoles4u2nxqv6l7rhis7mox5uywvrrpzsjety",
+        "tables": "baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa",
+        "car": "bafybeici5ow3ba3bqftmajskgkndykmk2ybfo5lsfib25ibn6rwd5sebfi"
+      },
+      "property_improvement": {
+        "cid": "baguqeerah276bes4g47yxjnikrypoxrov6uvj6l4jlbjfxwn4fi3wsxhy5ta",
+        "schema": "bafkreicyzlp65yrmpe674iijzzpsyzfbo3rluo5ejxhv7yl36x4socq3uy",
+        "tables": "baguqeera6ggjcnlyxjwf4u72afuhheanp5wqfpp5kh6fumhd2vku6w2ydjga",
+        "car": "bafybeieuycsxddtd7k4tdhizfks2hg5uibsdg74e7expadco22dcorleea"
+      }
+    }
+  },
+  "pr": "https://github.com/elephant-xyz/atlas/pull/268",
+  "published_at": "2026-12-02T17:07:43.238Z"
+}

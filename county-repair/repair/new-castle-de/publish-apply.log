@@ -1,0 +1,42 @@
+16:15:24 [publish new-castle-de] s3-car: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/publish-s3-car.log
+16:21:04 [publish new-castle-de] s3-car: done
+16:25:29 [publish new-castle-de] s3-import: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/publish-s3-import.log
+16:25:30 [publish new-castle-de] s3-import: done
+16:25:31 [publish new-castle-de] s3-import: server-side copy failed (the copy was not imported as a car (Cid QmTFJVtwLLBWPpQuqJQSJHeCj1YDwAYcrLrbwPa3AWJh2y, want baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq)); uploading the local car with import=car
+16:25:31 [publish new-castle-de] s3-import-upload: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/publish-s3-import-upload.log
+16:30:23 [publish new-castle-de] s3-import-upload: done
+16:30:23 [publish new-castle-de] s3-import: pin/ls lists baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq
+16:30:23 [publish new-castle-de] upload-tables: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/publish-upload-tables.log
+16:31:37 [publish new-castle-de] upload-tables: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/publish-upload-tables.log
+16:32:54 [publish new-castle-de] import-tables: running, progress in /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/publish-import-tables.log
+16:43:26 [publish new-castle-de] import-tables: done
+16:43:26 [publish new-castle-de] pin/ls lists the archive and tables roots
+{
+  "dry_run": false,
+  "plan": {
+    "county": "new-castle-de",
+    "page": "counties/DE/new-castle.json",
+    "branch": "repair/de-new-castle",
+    "pr_route": "token",
+    "car_file": "/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/convert-full/county.car",
+    "car_bytes": 4326684544,
+    "expected_root": "baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq",
+    "expected_tables": "baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa",
+    "schema": "bafkreidtbnd4ldygaykwsaoles4u2nxqv6l7rhis7mox5uywvrrpzsjety"
+  },
+  "page_json": {
+    "county": "new-castle",
+    "state": "DE",
+    "fips": "10003",
+    "groups": {
+      "county": {
+        "cid": "baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq",
+        "schema": "bafkreidtbnd4ldygaykwsaoles4u2nxqv6l7rhis7mox5uywvrrpzsjety",
+        "tables": "baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa",
+        "car": "bafybeici5ow3ba3bqftmajskgkndykmk2ybfo5lsfib25ibn6rwd5sebfi"
+      }
+    }
+  },
+  "pr": "https://github.com/elephant-xyz/atlas/pull/268",
+  "published_at": "2026-12-02T16:43:32.458Z"
+}
