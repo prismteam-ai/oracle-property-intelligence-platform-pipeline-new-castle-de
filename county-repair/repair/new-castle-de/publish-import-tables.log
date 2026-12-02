@@ -1,0 +1,85 @@
+=== 2026-12-02T16:32:54.847Z import-tables.mjs (time limit 702 min)
+16:32:55 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa: 30 part(s), county_root baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq, via s3
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa?format=raw
+16:32:55 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa: 30 table(s), 30 part(s), county_root baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/utility/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/flood_storm_information/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/property_has_sales_history/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/structure/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/address_has_parcel/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/property_has_address/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/lot/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/company_has_mailing_address/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/properties/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/layout_has_structure/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/property/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/person_has_mailing_address/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/person/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/parcel_has_geometry/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/address/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/sales_history/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/property_has_lot/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/layout/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/property_has_parcel/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/layout_has_layout/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/parcel/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/property_has_structure/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/property_has_layout/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/property_has_utility/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/address_has_geometry/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/company/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/sales_history_has_company/parts/0/cid?format=car
+16:32:55 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/geometry/parts/0/cid?format=car
+16:32:56 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/property_has_flood_storm_information/parts/0/cid?format=car
+16:32:56 fetched https://ipfs.filebase.io/ipfs/baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa/tables/sales_history_has_person/parts/0/cid?format=car
+16:33:02 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 3/30 written (28 blocks)
+16:33:15 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 6/30 written (132 blocks)
+16:33:21 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 9/30 written (337 blocks)
+16:33:22 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 12/30 written (612 blocks)
+16:33:26 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 15/30 written (887 blocks)
+16:33:28 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 18/30 written (1190 blocks)
+16:33:31 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 21/30 written (1474 blocks)
+16:33:33 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 24/30 written (1719 blocks)
+16:33:37 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 27/30 written (2439 blocks)
+16:33:43 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa parts: 30/30 written (2955 blocks)
+16:33:44 uploading import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car (761021690 bytes) with import=car
+16:34:01 uploaded 1/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:02 uploaded 2/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:09 uploaded 3/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:10 uploaded 4/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:23 uploaded 5/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:24 uploaded 6/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:32 uploaded 7/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:40 uploaded 8/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:45 uploaded 9/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:50 uploaded 10/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:50 uploaded 11/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:52 uploaded 12/12 part(s) of import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:34:53 tables baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa did not pin from its parts alone (S3 import of baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa as import/DE-new-castle-county-tables-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car failed: S3 CompleteMultipartUpload: HTTP 200 InvalidArgument <Error><Code>InvalidArgument</Code><Message>IPFS import failed: the CAR is missing blocks its DAG requires (1 missing). A CAR must contain every block of its DAG.</Message><RequestId>183a659cf6e246985); sending it again with the archive's blocks
+16:34:55 fetched https://ipfs.filebase.io/ipfs/local-county-car
+16:37:40 uploading import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car (5087706174 bytes) with import=car
+16:38:02 uploaded 4/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:38:17 uploaded 8/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:38:34 uploaded 12/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:38:50 uploaded 16/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:39:07 uploaded 20/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:39:30 uploaded 24/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:39:47 uploaded 28/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:40:03 uploaded 32/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:40:20 uploaded 36/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:40:40 uploaded 40/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:41:00 uploaded 44/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:41:15 uploaded 48/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:41:34 uploaded 52/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:41:48 uploaded 56/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:42:06 uploaded 60/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:42:28 uploaded 64/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:42:47 uploaded 68/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:43:01 uploaded 72/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:43:15 uploaded 76/76 part(s) of import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:43:25 uploaded import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car: 76 part(s), 5087706174 bytes; watching pin/ls for baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa
+16:43:25 baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa is listed as pinned recursively
+16:43:25 pinned baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa from import/DE-new-castle-county-tables-full-baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa.car
+16:43:26 pinned baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa recursively (listed by pin/ls); wrote /Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/upload-tables.json
+{"root":"baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa","pinned":true}
+=== 2026-12-02T16:43:26.114Z import-tables.mjs done

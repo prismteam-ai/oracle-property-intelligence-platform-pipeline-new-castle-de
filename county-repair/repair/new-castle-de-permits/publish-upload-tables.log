@@ -1,0 +1,8 @@
+=== 2026-12-02T17:05:24.855Z elephant-cli (time limit 718 min)
+error: Upload failed: dag/import failed: 400 Bad Request: {"Message":"IPFS import failed: the CAR is missing blocks its DAG requires (8 missing). A CAR must contain every block of its DAG.","Code":1,"Type":"error"}
+
+=== 2026-12-02T17:05:34.284Z elephant-cli exit code 2
+=== 2026-12-02T17:05:34.284Z elephant-cli (time limit 717 min)
+error: Upload failed: dag/import failed: 400 Bad Request: {"Message":"IPFS import failed: the CAR is missing blocks its DAG requires (8 missing). A CAR must contain every block of its DAG.","Code":1,"Type":"error"}
+
+=== 2026-12-02T17:05:43.912Z elephant-cli exit code 2

@@ -1,0 +1,12 @@
+{
+  "new-castle-de": {
+    "state": "DE",
+    "county": "new-castle",
+    "fips": "10003"
+  },
+  "new-castle-de-permits": {
+    "state": "DE",
+    "county": "new-castle",
+    "fips": "10003"
+  }
+}

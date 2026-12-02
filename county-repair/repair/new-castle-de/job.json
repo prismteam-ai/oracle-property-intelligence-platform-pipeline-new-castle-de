@@ -1,0 +1,65 @@
+{
+  "county": "new-castle-de",
+  "page": "DE/new-castle",
+  "status": "needs-re-mining",
+  "reason": "no Atlas PR; provenance needs-re-mining",
+  "next": "onboard-county from source",
+  "run_at": "2026-11-06T17:42:32.220Z",
+  "dry_run": false,
+  "snapshot": {
+    "submissions": [
+      "#1 adamkalamchi (open)"
+    ],
+    "atlas_main": null,
+    "atlas_prs": []
+  },
+  "classification": null,
+  "provenance": {
+    "verdict": "needs-re-mining",
+    "usable": [],
+    "unpublished": [],
+    "blocked": [
+      {
+        "sub": "#1 adamkalamchi",
+        "dataset": "leads (parcels)",
+        "level": "none",
+        "available": true,
+        "evidence": "no URL field (6361 rows)",
+        "probed": "https://ipfs.filebase.io/ipfs/bafybeibrh3owpc6cpbn66sqdojcdbuxa2tphw3rle5olmhex6clcgjkk3q",
+        "probed_at": "2026-11-06T17:32:09.650Z",
+        "why": "level none < request"
+      },
+      {
+        "sub": "#1 adamkalamchi",
+        "dataset": "permits",
+        "level": "none",
+        "available": true,
+        "evidence": "no URL field (254 rows)",
+        "probed": "https://ipfs.filebase.io/ipfs/bafybeicffrry25tq3o4zp4fwn6hovj7tx3jn7o6lcx7s3i2uqn2wohxrqi",
+        "probed_at": "2026-11-06T17:32:09.954Z",
+        "why": "level none < request"
+      }
+    ]
+  },
+  "action": null,
+  "conversion": null,
+  "labels": {
+    "job": "repair-job@1",
+    "engine": "elephant-cli@1.58.1",
+    "classifier": "c8fc4b3c",
+    "policy": "01926dee",
+    "provenance_screen": "018bd4c3"
+  },
+  "history": [
+    {
+      "run_at": "2026-11-06T17:18:16.785Z",
+      "status": "needs-provenance-check",
+      "action": null
+    },
+    {
+      "run_at": "2026-11-06T17:32:19.233Z",
+      "status": "needs-re-mining",
+      "action": null
+    }
+  ]
+}

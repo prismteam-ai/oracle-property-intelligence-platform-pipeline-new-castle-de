@@ -1,0 +1,8 @@
+2026-12-02T16:37:47Z transform permits
+2026-12-02T16:57:12Z transform: 118570 properties
+flattened 118570 properties
+2026-12-02T16:59:55Z hash + CAR (packed)
+2026-12-02T17:01:36Z CAR root baguqeerah276bes4g47yxjnikrypoxrov6uvj6l4jlbjfxwn4fi3wsxhy5ta
+2026-12-02T17:01:36Z validate CAR
+2026-12-02T17:01:43Z export tables
+2026-12-02T17:02:02Z DONE {"command":"export-tables","input":"/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/convert-full/county.car","output":"/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/convert-full/tables","car":"/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de-permits/convert-full/tables/tables.car","root":"baguqeera6ggjcn

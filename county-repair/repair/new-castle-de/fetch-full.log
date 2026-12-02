@@ -1,0 +1,17 @@
+parcels {"layer":"https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0","reported":203894,"rows":203894,"duplicate_order_keys":0,"pages_fetched":204,"finished_at":"2026-12-02T14:16:36.717Z"}
+units {"layer":"https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/5","reported":40072,"rows":40072,"duplicate_order_keys":0,"pages_fetched":41,"finished_at":"2026-12-02T14:17:54.807Z"}
+structures {"layer":"https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/6","reported":238601,"rows":238601,"duplicate_order_keys":0,"pages_fetched":239,"finished_at":"2026-12-02T14:26:03.919Z"}
+permits-0 {"layer":"https://gis.nccde.org/agsserver/rest/services/CustomMaps/Permits/MapServer/0","reported":7803,"rows":7803,"duplicate_order_keys":0,"pages_fetched":8,"finished_at":"2026-12-02T14:26:21.302Z"}
+permits-1 {"layer":"https://gis.nccde.org/agsserver/rest/services/CustomMaps/Permits/MapServer/1","reported":10606,"rows":10606,"duplicate_order_keys":0,"pages_fetched":11,"finished_at":"2026-12-02T14:26:44.745Z"}
+permits-2 {"layer":"https://gis.nccde.org/agsserver/rest/services/CustomMaps/Permits/MapServer/2","reported":2316,"rows":2316,"duplicate_order_keys":0,"pages_fetched":3,"finished_at":"2026-12-02T14:26:51.691Z"}
+Invalid string length
+file:///Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/fetch.mjs:98
+  writeFileSync(`${dir}/rows.ndjson.gz`, gzipSync(lines.join('\n') + '\n'));
+                                                        ^
+
+RangeError: Invalid string length
+    at Array.join (<anonymous>)
+    at fetchLayer (file:///Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/fetch.mjs:98:57)
+    at async file:///Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/fetch.mjs:109:11
+
+Node.js v26.13.1

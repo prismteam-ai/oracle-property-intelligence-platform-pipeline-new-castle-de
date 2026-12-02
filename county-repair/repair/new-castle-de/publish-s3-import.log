@@ -1,0 +1,8 @@
+=== 2026-12-02T16:25:29.908Z aws (time limit 710 min)
+{
+    "CopyObjectResult": {
+        "ETag": "\"02ea21b331ec0f4a3a03574f1cea3a49-516\"",
+        "LastModified": "0001-01-01T00:00:00+00:00"
+    }
+}
+=== 2026-12-02T16:25:30.414Z aws done

@@ -1,0 +1,8 @@
+2026-12-02T15:33:12Z transform county
+2026-12-02T15:49:32Z transform: 219332 properties
+flattened 219332 properties
+2026-12-02T16:02:05Z hash + CAR (packed)
+2026-12-02T16:11:05Z CAR root baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq
+2026-12-02T16:11:05Z validate CAR
+2026-12-02T16:11:59Z export tables
+2026-12-02T16:14:17Z DONE {"command":"export-tables","input":"/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/convert-full/county.car","output":"/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/convert-full/tables","car":"/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/convert-full/tables/tables.car","root":"baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2n

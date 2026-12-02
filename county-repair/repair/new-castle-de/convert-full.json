@@ -1,0 +1,405 @@
+{
+  "county": "new-castle-de",
+  "submission": "re-mined: county GIS Parcels/0 plus Structures/6 buildings (#1 adamkalamchi lacks per-row provenance)",
+  "mode": "full",
+  "started_at": "2026-12-02T15:49:32.906Z",
+  "stages": {
+    "source": {
+      "file": "/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/source/rows.ndjson.gz",
+      "url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0 (+ MapServer/6 Structures, source/structures/rows.ndjson.gz)"
+    },
+    "transform": {
+      "source": "/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/source/rows.ndjson.gz",
+      "rows_read": 203894,
+      "properties": 219332,
+      "units_written": 15438,
+      "unit_parcels_available": 15438,
+      "addressless": 176,
+      "renamed_ids": 14,
+      "renamed": [
+        {
+          "id": "0805110032-DUP2-61046",
+          "prclid": "0805110032",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=61000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1003310289-DUP2-89249",
+          "prclid": "1003310289",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=89000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP2-114109",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP3-114110",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP4-114111",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP5-114112",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP6-114113",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP7-114114",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP8-114115",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP9-114116",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP10-114117",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP11-114118",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "1202800011-DUP12-114119",
+          "prclid": "1202800011",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=114000&resultRecordCount=1000&f=geojson"
+        },
+        {
+          "id": "2308100017-DUP2-201823",
+          "prclid": "2308100017",
+          "reason": "repeated PRCLID",
+          "source_url": "https://gis.nccde.org/agsserver/rest/services/BaseMaps/Base_Layers/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&orderByFields=NEW_OID%2CPRCLID&resultOffset=201000&resultRecordCount=1000&f=geojson"
+        }
+      ],
+      "unmapped_propclass": {
+        "EXEMPT FARMLAND": 6
+      },
+      "owner_kinds": {
+        "company": 45494,
+        "person": 153379,
+        "unparsed": 5019,
+        "none": 15440
+      },
+      "structures": {
+        "parcels_with_buildings_source": 176905,
+        "properties_with_buildings": 176548,
+        "worded_parcels": 158659,
+        "coded_only_parcels": 18246,
+        "codebook": {
+          "BSMT_FN_TYPE": {
+            "0": "NO BASEMENT FINISH",
+            "1": "FIN FLOOR & CEILING",
+            "2": "OPEN FIN FL,WAL & CE",
+            "4": "F FIN,X LITE & AIR",
+            "NO BASEMENT FINISH": "NO BASEMENT FINISH"
+          },
+          "BLDG_DESIGN": {
+            "CONTEMP": "CONTEMP",
+            "COLONIAL": "COLONIAL",
+            "SL": "SPLIT",
+            "RR": "RASDRANH",
+            "CL": "COLONIAL",
+            "CC": "CAPE COD",
+            "BG": "BUNGALOW",
+            "RC": "RANCH",
+            "HD": "HALF DPLX",
+            "CT": "CONTEMP",
+            "FP": "FOURPLEX",
+            "TD": "TUDOR"
+          },
+          "ROOF_TYPE": {
+            "HIP": "HIP",
+            "GABLE": "GABLE",
+            "GB": "GABLE",
+            "HP": "HIP",
+            "FL": "FLAT",
+            "GL": "GAMBREL",
+            "MD": "MANSARD"
+          },
+          "ROOF_MATERIAL": {
+            "ASPHALT": "ASPHALT",
+            "AP": "ASPHALT",
+            "CM": "COMPWOOD",
+            "AB": "ASBESTOS"
+          },
+          "FOUNDATION_TYPE": {
+            "CONTINUOUS": "CONTINUOUS",
+            "C": "CONTINUOUS",
+            "S": "SLAB"
+          },
+          "EXT_WALL_TYP_1": {
+            "STUCCO": "STUCCO",
+            "BRICK": "BRICK",
+            "ALUMINIUM OR VINYL": "ALUMINIUM OR VINYL",
+            "WOOD SIDING": "WOOD SIDING"
+          },
+          "EXT_WALL_TYP_2": {
+            "BRICK": "BRICK",
+            "STONE": "STONE",
+            "ST": "STONE",
+            "BR": "BRICK",
+            "WD": "WOOD SIDING",
+            "SC": "STUCCO",
+            "AB": "ASBESTOS",
+            "CB": "CONCRETE BLOCK",
+            "AL": "ALUMINIUM OR VINYL",
+            "AP": "ASPHALT",
+            "OT": "OTHER"
+          },
+          "HEAT_TYPE": {
+            "HOT AIR": "HOT AIR",
+            "HEAT-PUMP": "HEAT-PUMP",
+            "FA": "HOT AIR",
+            "HW": "HOTWATER",
+            "HP": "HEAT-PUMP",
+            "EL": "ELECTRIC",
+            "OT": "HOT AIR"
+          },
+          "AIR_COND": {
+            "AIR CONDITIONING": "AIR CONDITIONING",
+            "AC": "AIR CONDITIONING"
+          },
+          "FLOOR_FINISH": {
+            "CARPET": "CARPET",
+            "WOOD": "WOOD"
+          },
+          "INT_WALL_FINISH": {
+            "DRYWALL": "DRYWALL",
+            "PLASTER": "PLASTER"
+          }
+        },
+        "unmapped_values": {
+          "BLDG_DESIGN": {
+            "RSAUXIMP": 180,
+            "CAPE COD": 11186,
+            "OLD STYLE": 1414,
+            "OS": 632,
+            "BUNGALOW": 2534,
+            "RASDRANH": 3952,
+            "SPLIT": 12290,
+            "TWHS END": 6477,
+            "TWHS INSIDE": 12075,
+            "HALF DPLX": 9647,
+            "GAR & QTRS": 236,
+            "UNIQUE": 296,
+            "UQ": 89,
+            "RX": 177,
+            "TE": 815,
+            "GQ": 24,
+            "ROW END": 2961,
+            "ROW INSD": 7857,
+            "CONDOMINIUM": 1101,
+            "DUPLEX": 465,
+            "DP": 137,
+            "MF": 49,
+            "CD": 12,
+            "VT": 4,
+            "FOURPLEX": 18,
+            "TRIPLEX": 20,
+            "TP": 5,
+            "TI": 1340,
+            "RE": 727,
+            "RI": 2275,
+            "MD": 25,
+            "MODULAR HOME": 4,
+            "MN": 8,
+            "MANUFACTURED HOME": 2
+          },
+          "FOUNDATION_TYPE": {
+            "CONTINUOUS": 23965,
+            "P": 25
+          },
+          "HEAT_TYPE": {
+            "HOTWATER": 21362,
+            "SPACEHET": 273,
+            "STEAM": 117,
+            "AIRCONDT": 60,
+            "GRAVHTAR": 88,
+            "UN": 117,
+            "ST": 32,
+            "GEOTHERMAL": 7,
+            "GR": 87,
+            "GT": 15,
+            "AC": 4
+          },
+          "AIR_COND": {
+            "AIR CONDITIONING": 115299,
+            "GR": 6,
+            "HW": 1
+          },
+          "EXT_WALL_TYP_1": {
+            "0": 1,
+            "1": 167,
+            "2": 89,
+            "3": 10,
+            "4": 4,
+            "5": 11,
+            "6": 3,
+            "7": 2,
+            "8": 60,
+            "9": 25,
+            "10": 78,
+            "11": 25,
+            "12": 12,
+            "13": 69,
+            "STONE": 1929,
+            "ASBESTOS": 18228,
+            "ALUMINIUM OR VINYL": 71950,
+            "ASPHALT": 317,
+            "OTHER": 154
+          },
+          "FLOOR_FINISH": {
+            "WOOD": 89046,
+            "SOFTWOOD": 3686,
+            "OTHER": 3298,
+            "TILE": 12,
+            "INLAID WOOD": 1
+          },
+          "EXT_WALL_TYP_2": {
+            "WOOD SIDING": 4239,
+            "ALUMINIUM OR VINYL": 7285,
+            "ASPHALT": 181,
+            "CONCRETE BLOCK": 664,
+            "ASBESTOS": 1805,
+            "OTHER": 64,
+            "PLATE GLASS": 4,
+            "FIBER CEMENT": 1,
+            "FC": 6,
+            "FR": 4,
+            "SL": 1,
+            "FL": 1,
+            "GB": 1,
+            "AS": 1
+          },
+          "ROOF_MATERIAL": {
+            "FG": 5249,
+            "COMPWOOD": 14365,
+            "FIBERGLASS": 55,
+            "ASBESTOS": 509,
+            "MT": 189,
+            "TL": 28,
+            "WS": 64,
+            "SL": 154,
+            "COMPSTEL": 95,
+            "OT": 24,
+            "CS": 4
+          },
+          "INT_WALL_FINISH": {
+            "FIBERBOARD": 342,
+            "UNFINISHED": 30,
+            "PINE": 17
+          },
+          "ROOF_TYPE": {
+            "OT": 8
+          }
+        }
+      },
+      "address_points": {
+        "loaded": 240487,
+        "properties_with_point": 202791
+      },
+      "zoning": {
+        "polygons": {
+          "town": 870,
+          "county": 2110
+        },
+        "properties_with_zoning": 218046
+      },
+      "flood": {
+        "polygons": {
+          "zones": 4263,
+          "panels": 114
+        },
+        "properties_with_flood": 217944
+      },
+      "classes": {
+        "loaded": 203891,
+        "parcels_typed_from_class": 195169,
+        "historic_parcels": 66
+      },
+      "seed_group": "bafkreigquj5dtculoggaejynrbqfoz7hwt4gzf3fkpxzdpipeutgqtxcju",
+      "county_group": "bafkreidtbnd4ldygaykwsaoles4u2nxqv6l7rhis7mox5uywvrrpzsjety"
+    },
+    "car": {
+      "ok": true,
+      "root": "baguqeeradpf7ne3r5psamcaqddxmeusazz7ugf7elxn7q6yowbzowtcab6rq",
+      "file": "/Users/adamkalamchi/code/prismteam/county-repair-job/repair/new-castle-de/convert-full/county.car",
+      "blocks": 1096705,
+      "layout": "packed",
+      "data_groups": 438664,
+      "packed": 219332,
+      "not_packed": 0,
+      "summary": "CAR passed every check"
+    },
+    "tables": {
+      "root": "baguqeera2i33mgyvn4sbwv5qc6pjecpx4dli2nipqiq3zu4bnlle6eav7qaa",
+      "tables": [
+        "address",
+        "address_has_geometry",
+        "address_has_parcel",
+        "company",
+        "company_has_mailing_address",
+        "flood_storm_information",
+        "geometry",
+        "layout",
+        "layout_has_layout",
+        "layout_has_structure",
+        "lot",
+        "parcel",
+        "parcel_has_geometry",
+        "person",
+        "person_has_mailing_address",
+        "properties",
+        "property",
+        "property_has_address",
+        "property_has_flood_storm_information",
+        "property_has_layout",
+        "property_has_lot",
+        "property_has_parcel",
+        "property_has_sales_history",
+        "property_has_structure",
+        "property_has_utility",
+        "sales_history",
+        "sales_history_has_company",
+        "sales_history_has_person",
+        "structure",
+        "utility"
+      ],
+      "missing": []
+    }
+  },
+  "ok": true,
+  "note": "Built by repair/new-castle-de/convert-chain.sh with Elephant CLI 2 (build 94db3af): transform, flatten, packed hash, CAR validate, export-tables.",
+  "finished_at": "2026-12-02T16:15:09.284Z"
+}
